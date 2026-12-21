@@ -1,0 +1,70 @@
+/* Global reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root settings */
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #f5f5ff;
+  background: #080a18;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Body */
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+  background: #080a18;
+}
+
+/* React root element */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Headings */
+
+h1,
+h2,
+h3 {
+  color: #f5f5ff;
+}
+
+/* Links */
+
+a {
+  color: inherit;
+}
+
+/* Buttons */
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Form elements */
+
+input {
+  font-family: inherit;
+}
+
+/* Selection */
+
+::selection {
+  background: #9278ff;
+  color: #080a18;
+}
